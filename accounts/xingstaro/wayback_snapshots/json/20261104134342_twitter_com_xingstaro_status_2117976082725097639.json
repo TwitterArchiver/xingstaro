@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053435734737186816",
+    "conversation_id": "2117976082725097639",
+    "created_at": "2026-11-04T13:43:42.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T14:43:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117976082725097639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2054912328978817024",
+          "start": 3,
+          "username": "Nauseous_17"
+        },
+        {
+          "end": 44,
+          "id": "1638959586140098560",
+          "start": 34,
+          "username": "fanwei_17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117976082725097639",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117971202841194875",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nauseous_17: 我是 反胃的Sisyphus 前世@fanwei_17\n本账号暂作为转世号\n前世3k+fo目前被彻底封杀 没有具体违规帖子 没有邮箱提醒 没有私信点赞收藏权 没有申述入口 \n\n一段时间内会主用此账号，请私信未回复的同学们重新联系我哦\n这里希望大…"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [fanwei_17].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "fanwei_17",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "fanwei_17"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1269,
+        "media_key": "3_2117971192879714304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSLlBQbEAAvrlf.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053435734737186816",
+        "conversation_id": "2117976082725097639",
+        "created_at": "2026-11-04T13:43:42.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:43:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117976082725097639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2054912328978817024",
+              "start": 3,
+              "username": "Nauseous_17"
+            },
+            {
+              "end": 44,
+              "id": "1638959586140098560",
+              "start": 34,
+              "username": "fanwei_17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117976082725097639",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117971202841194875",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nauseous_17: 我是 反胃的Sisyphus 前世@fanwei_17\n本账号暂作为转世号\n前世3k+fo目前被彻底封杀 没有具体违规帖子 没有邮箱提醒 没有私信点赞收藏权 没有申述入口 \n\n一段时间内会主用此账号，请私信未回复的同学们重新联系我哦\n这里希望大…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117971192879714304"
+          ]
+        },
+        "author_id": "2054912328978817024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117971202841194875",
+        "created_at": "2026-11-04T13:24:19.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:24:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117971202841194875"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 27,
+              "id": "1638959586140098560",
+              "start": 17,
+              "username": "fanwei_17"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dfueu8QD5R",
+              "end": 161,
+              "expanded_url": "https://x.com/Nauseous_17/status/2117971202841194875/photo/1",
+              "media_key": "3_2117971192879714304",
+              "start": 138,
+              "url": "https://t.co/dfueu8QD5R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117971202841194875",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117971192879714304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 292,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我是 反胃的Sisyphus 前世@fanwei_17\n本账号暂作为转世号\n前世3k+fo目前被彻底封杀 没有具体违规帖子 没有邮箱提醒 没有私信点赞收藏权 没有申述入口 \n\n一段时间内会主用此账号，请私信未回复的同学们重新联系我哦\n这里希望大家帮我转帖\n谢谢你们 爱你们. https://t.co/dfueu8QD5R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T11:25:59.000Z",
+        "description": "糯米炸号中附身星星账号玩\n互fo查成分回 回得慢请戳我\n100%pyscho/💊/ 🔪/🩸",
+        "id": "2053435734737186816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117976082725097639",
+        "name": "星星⭐(糯米附身版",
+        "pinned_tweet_id": "2054203632053338154",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053435734737186816/1778413446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053501608462331905/x3e1fQHZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 609,
+          "following_count": 461,
+          "like_count": 1798,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 1195
+        },
+        "url": "",
+        "username": "xingstaro",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-14T13:11:55.000Z",
+        "description": "无性别enby/trip report/偏爱:@Numiouoo \n药理help/互动互fo/友全部/社交障碍(私信慢回漏回请见谅,非眼熟不闲聊,非眼熟提问药理请使用问答箱)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/AjBpCjFKeY"
+              }
+            ]
+          }
+        },
+        "id": "2054912328978817024",
+        "is_identity_verified": false,
+        "location": "Hopelessly free",
+        "most_recent_tweet_id": "2117976009652027823",
+        "name": "十七Nauseous",
+        "pinned_tweet_id": "2117971202841194875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054912328978817024/1778864618",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067675245201563648/LId8p_ka_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 115,
+          "like_count": 507,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 275
+        },
+        "url": "https://t.co/AjBpCjFKeY",
+        "username": "Nauseous_17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
